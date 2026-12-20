@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ANH BA TRÀ CÚ</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="/">ANH BA TRÀ CÚ</a><span class="online">● NHẬN ĐƠN</span></header>
+<main><section class="hero"><p class="tag">BLOX FRUITS SERVICE</p><h1>CÀY THUÊ<br><em>NHANH • GỌN • RÕ RÀNG</em></h1><p>Chọn dịch vụ, gửi yêu cầu và nhận mã đơn để theo dõi.</p></section>
+<section class="panel"><h2>Đặt đơn cày thuê</h2><form id="orderForm">
+<label>Tên Roblox (không nhập mật khẩu)<input name="roblox" required maxlength="40" placeholder="Tên người chơi"></label>
+<label>Dịch vụ<select name="service" required><option value="">-- Chọn dịch vụ --</option><option>Cày level</option><option>Cày Beli</option><option>Cày Mastery</option><option>Cày vật phẩm</option><option>Khác</option></select></label>
+<label>Mô tả yêu cầu<textarea name="details" required maxlength="500" placeholder="Ví dụ: level hiện tại, mục tiêu, yêu cầu cụ thể..."></textarea></label>
+<label>Số tiền dự kiến (VNĐ)<input name="amount" type="number" min="1000" step="1000" required placeholder="Ví dụ: 20000"></label>
+<label>Liên hệ (Facebook/Zalo)<input name="contact" required maxlength="80" placeholder="Thông tin liên hệ"></label>
+<label class="check"><input type="checkbox" required> Tôi hiểu đơn chỉ được xác nhận sau khi admin kiểm tra thanh toán.</label>
+<button type="submit">GỬI ĐƠN</button></form><div id="result" class="result" aria-live="polite"></div></section>
+<section class="panel"><h2>Thanh toán QR ngân hàng</h2><p>Quét mã QR bên dưới. Tên người nhận hiển thị trên mã là <strong>NONG LO TU</strong>. Chỉ chuyển khoản sau khi admin xác nhận số tiền và nội dung chuyển khoản cho đơn của bạn.</p><img class="payment-qr" src="qr-thanh-toan.jpg" alt="QR nhận thanh toán"><p class="muted">QR tĩnh không tự xác nhận giao dịch. Shop chỉ xác nhận khi kiểm tra tiền thực nhận trong ứng dụng ngân hàng. Không gửi mật khẩu Roblox, mã OTP, cookie hoặc thông tin đăng nhập ngân hàng.</p></section>
+<footer>© ANH BA TRÀ CÚ · Dịch vụ độc lập, không thuộc Roblox.</footer></main><script src="app.js"></script></body></html>
